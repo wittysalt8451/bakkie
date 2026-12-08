@@ -1,0 +1,15 @@
+[
+  {
+    "id": "gitaarcase",
+    "name": "Gitaarcase",
+    "hp": 84,
+    "rows": 1,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "chainIds": [
+      "gitaar-loop-beat"
+    ]
+  }
+]

@@ -1,0 +1,527 @@
+[
+  {
+    "id": "pams-pro",
+    "name": "Pamela's PRO Workout",
+    "brand": "ALM",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "clock",
+      "clock-div",
+      "lfo",
+      "euclidean",
+      "random"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "bitbox-mk2",
+    "name": "Bitbox mk2",
+    "brand": "1010music",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "sampler",
+      "looper",
+      "recorder",
+      "slicer",
+      "line-in"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false,
+      "lineLevelIn": true
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "versio-granulita",
+    "name": "Versio (Granulita)",
+    "brand": "Noise Engineering",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "granular",
+      "freeze",
+      "texture"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "firmware": "Granulita",
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "electus-versio",
+    "name": "Electus Versio",
+    "brand": "Noise Engineering",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren. Tags: TODO"
+  },
+  {
+    "id": "perkons-voice",
+    "name": "Perkons Voice",
+    "brand": "Erica Synths",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "drum-voice"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "erica-cymbals",
+    "name": "Cymbals",
+    "brand": "Erica Synths",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "cymbal",
+      "hihat",
+      "drum-voice"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "erica-snare",
+    "name": "Snare",
+    "brand": "Erica Synths",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "snare",
+      "drum-voice"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "hihatsa",
+    "name": "hihatsA",
+    "brand": "",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "hihat",
+      "drum-voice"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "kickforce2000",
+    "name": "Kickforce2000",
+    "brand": "96audio",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "own-design",
+    "tags": [
+      "kick",
+      "drum-voice"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren. Eigen ontwerp"
+  },
+  {
+    "id": "stolperbeats",
+    "name": "Stolperbeats",
+    "brand": "Making Sound Machines",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "trigger-seq"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "ubursts",
+    "name": "µBurst",
+    "brand": "",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "granular",
+      "freeze",
+      "looper",
+      "delay"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "firmware": "Clouds / Parasites",
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "ensemble-osc",
+    "name": "Ensemble Oscillator",
+    "brand": "4ms",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "oscillator"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "brand": "Bastl",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "complex-osc",
+      "oscillator"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "black-hole-dsp2",
+    "name": "Black Hole DSP2",
+    "brand": "Erica Synths",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "delay",
+      "reverb",
+      "pitch-shift"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "ssg",
+    "name": "Steady State Gate",
+    "brand": "SSF",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren. Tags: TODO"
+  },
+  {
+    "id": "addac215",
+    "name": "ADDAC215 Dual S&H+",
+    "brand": "ADDAC System",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "sample-hold",
+      "random"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "rits-qpm",
+    "name": "QPM",
+    "brand": "Rides in the Storm",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren. Tags: TODO"
+  },
+  {
+    "id": "patch-init",
+    "name": "Patch.Init",
+    "brand": "Electrosmith",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "filter",
+      "programmable"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren. Nu als DJ-filter"
+  },
+  {
+    "id": "cockpit-2",
+    "name": "Cockpit 2",
+    "brand": "Bastl",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "mixer",
+      "output"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "mixup",
+    "name": "Mixup",
+    "brand": "",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "mixer"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  },
+  {
+    "id": "source-denergie",
+    "name": "Source d'Énergie",
+    "brand": "Eowave",
+    "hp": 0,
+    "power": {
+      "p12": 0,
+      "m12": 0
+    },
+    "status": "owned",
+    "tags": [
+      "power"
+    ],
+    "io": {
+      "audioIn": 0,
+      "audioOut": 0,
+      "cvIn": 0,
+      "cvOut": 0,
+      "gateIn": 0,
+      "gateOut": 0,
+      "stereo": false
+    },
+    "notes": "HP, stroom en I/O nog controleren."
+  }
+]

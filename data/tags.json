@@ -1,0 +1,80 @@
+[
+  {
+    "group": "Bron",
+    "tags": [
+      "oscillator",
+      "complex-osc",
+      "noise",
+      "drum-voice",
+      "kick",
+      "snare",
+      "hihat",
+      "cymbal",
+      "sampler"
+    ]
+  },
+  {
+    "group": "Bewerking",
+    "tags": [
+      "filter",
+      "vca",
+      "gate",
+      "distortion",
+      "wavefolder"
+    ]
+  },
+  {
+    "group": "Ruimte/tijd",
+    "tags": [
+      "delay",
+      "reverb",
+      "granular",
+      "freeze",
+      "looper",
+      "recorder",
+      "slicer",
+      "pitch-shift"
+    ]
+  },
+  {
+    "group": "Modulatie",
+    "tags": [
+      "lfo",
+      "envelope",
+      "envelope-follower",
+      "random",
+      "sample-hold",
+      "quantizer"
+    ]
+  },
+  {
+    "group": "Timing",
+    "tags": [
+      "clock",
+      "clock-div",
+      "euclidean",
+      "trigger-seq",
+      "cv-seq",
+      "transient-detect"
+    ]
+  },
+  {
+    "group": "Routing",
+    "tags": [
+      "mixer",
+      "output",
+      "input",
+      "line-in",
+      "mult",
+      "utility",
+      "power"
+    ]
+  },
+  {
+    "group": "Overig",
+    "tags": [
+      "texture",
+      "programmable"
+    ]
+  }
+]

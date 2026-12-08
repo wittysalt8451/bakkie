@@ -1,0 +1,33 @@
+[
+  {
+    "id": "gitaar-loop-beat",
+    "name": "Gitaar → loop → beat",
+    "favorite": true,
+    "steps": [
+      {
+        "role": "line-in",
+        "moduleId": "bitbox-mk2"
+      },
+      {
+        "role": "looper",
+        "moduleId": "bitbox-mk2"
+      },
+      {
+        "role": "envelope-follower",
+        "note": "of transient-detect; triggert de drums uit de gitaar"
+      },
+      {
+        "role": "drum-voice",
+        "moduleId": "kickforce2000"
+      },
+      {
+        "role": "granular",
+        "moduleId": "versio-granulita"
+      },
+      {
+        "role": "output",
+        "moduleId": "cockpit-2"
+      }
+    ]
+  }
+]
