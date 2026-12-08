@@ -3,10 +3,10 @@
     "id": "pams-pro",
     "name": "Pamela's PRO Workout",
     "brand": "ALM",
-    "hp": 0,
+    "hp": 8,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 60,
+      "m12": 10
     },
     "status": "owned",
     "tags": [
@@ -25,15 +25,15 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "bitbox-mk2",
     "name": "Bitbox mk2",
     "brand": "1010music",
-    "hp": 0,
+    "hp": 26,
     "power": {
-      "p12": 0,
+      "p12": 400,
       "m12": 0
     },
     "status": "owned",
@@ -54,16 +54,16 @@
       "stereo": false,
       "lineLevelIn": true
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "versio-granulita",
     "name": "Versio (Granulita)",
     "brand": "Noise Engineering",
-    "hp": 0,
+    "hp": 10,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 125,
+      "m12": 70
     },
     "status": "owned",
     "tags": [
@@ -81,16 +81,16 @@
       "stereo": false
     },
     "firmware": "Granulita",
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren. Versio-revisie onbekend: oud 70/70 mA, nieuw 125/10 mA; hier per rail het hoogste (125/70)."
   },
   {
     "id": "electus-versio",
     "name": "Electus Versio",
     "brand": "Noise Engineering",
-    "hp": 0,
+    "hp": 10,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 125,
+      "m12": 70
     },
     "status": "owned",
     "tags": [],
@@ -103,16 +103,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren. Tags: TODO"
+    "notes": "I/O nog controleren. Tags: TODO Versio-revisie onbekend: oud 70/70 mA, nieuw 125/10 mA; hier per rail het hoogste (125/70)."
   },
   {
     "id": "perkons-voice",
     "name": "Perkons Voice",
     "brand": "Erica Synths",
-    "hp": 0,
+    "hp": 14,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 59,
+      "m12": 30
     },
     "status": "owned",
     "tags": [
@@ -127,16 +127,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "erica-cymbals",
     "name": "Cymbals",
     "brand": "Erica Synths",
-    "hp": 0,
+    "hp": 10,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 95,
+      "m12": 36
     },
     "status": "owned",
     "tags": [
@@ -153,16 +153,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "erica-snare",
     "name": "Snare",
     "brand": "Erica Synths",
-    "hp": 0,
+    "hp": 10,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 37,
+      "m12": 35
     },
     "status": "owned",
     "tags": [
@@ -178,16 +178,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "hihatsa",
     "name": "hihatsA",
-    "brand": "",
-    "hp": 0,
+    "brand": "Erica Synths",
+    "hp": 10,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 33,
+      "m12": 26
     },
     "status": "owned",
     "tags": [
@@ -203,16 +203,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren. Aangenomen: Erica Synths Hi-Hats A."
   },
   {
     "id": "kickforce2000",
     "name": "Kickforce2000",
-    "brand": "96audio",
-    "hp": 0,
+    "brand": "Noise Engineering",
+    "hp": 10,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 125,
+      "m12": 70
     },
     "status": "own-design",
     "tags": [
@@ -228,16 +228,17 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren. Eigen ontwerp"
+    "notes": "I/O nog controleren. Eigen ontwerp Eigen firmware op Versio-hardware. Versio-revisie onbekend: oud 70/70 mA, nieuw 125/10 mA; hier per rail het hoogste (125/70).",
+    "firmware": "Kickforce2000"
   },
   {
     "id": "stolperbeats",
     "name": "Stolperbeats",
     "brand": "Making Sound Machines",
-    "hp": 0,
+    "hp": 29,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 280,
+      "m12": 13
     },
     "status": "owned",
     "tags": [
@@ -252,16 +253,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren. 26 HP + meegeleverde 3 HP expander."
   },
   {
     "id": "ubursts",
     "name": "µBurst",
-    "brand": "",
-    "hp": 0,
+    "brand": "After Later Audio",
+    "hp": 8,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 120,
+      "m12": 10
     },
     "status": "owned",
     "tags": [
@@ -280,16 +281,16 @@
       "stereo": false
     },
     "firmware": "Clouds / Parasites",
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren. Clone van Mutable Clouds; specs verschillen per bouwer."
   },
   {
     "id": "ensemble-osc",
     "name": "Ensemble Oscillator",
     "brand": "4ms",
-    "hp": 0,
+    "hp": 16,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 114,
+      "m12": 45
     },
     "status": "owned",
     "tags": [
@@ -304,16 +305,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "pizza",
     "name": "Pizza",
     "brand": "Bastl",
-    "hp": 0,
+    "hp": 8,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 90,
+      "m12": 20
     },
     "status": "owned",
     "tags": [
@@ -329,16 +330,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "black-hole-dsp2",
     "name": "Black Hole DSP2",
     "brand": "Erica Synths",
-    "hp": 0,
+    "hp": 16,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 170,
+      "m12": 56
     },
     "status": "owned",
     "tags": [
@@ -355,16 +356,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren. Erica/ModularGrid: 170 mA +12; sommige winkels 70 mA. Hoogste aangehouden."
   },
   {
     "id": "ssg",
     "name": "Steady State Gate",
-    "brand": "SSF",
-    "hp": 0,
+    "brand": "Steady State Fate",
+    "hp": 8,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 76,
+      "m12": 72
     },
     "status": "owned",
     "tags": [],
@@ -377,16 +378,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren. Tags: TODO"
+    "notes": "I/O nog controleren. Tags: TODO Originele SSG. De Stereo Field-versie is 10 HP, 120/120 mA."
   },
   {
     "id": "addac215",
     "name": "ADDAC215 Dual S&H+",
     "brand": "ADDAC System",
-    "hp": 0,
+    "hp": 6,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 50,
+      "m12": 50
     },
     "status": "owned",
     "tags": [
@@ -402,13 +403,13 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "rits-qpm",
     "name": "QPM",
     "brand": "Rides in the Storm",
-    "hp": 0,
+    "hp": 4,
     "power": {
       "p12": 0,
       "m12": 0
@@ -424,16 +425,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren. Tags: TODO"
+    "notes": "I/O nog controleren. Tags: TODO Passieve multiple, geen stroom."
   },
   {
     "id": "patch-init",
     "name": "Patch.Init",
     "brand": "Electrosmith",
-    "hp": 0,
+    "hp": 10,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 90,
+      "m12": 5
     },
     "status": "owned",
     "tags": [
@@ -449,16 +450,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren. Nu als DJ-filter"
+    "notes": "I/O nog controleren. Nu als DJ-filter Stroom hangt af van firmware (max. volgens Electrosmith)."
   },
   {
     "id": "cockpit-2",
     "name": "Cockpit 2",
-    "brand": "Bastl",
-    "hp": 0,
+    "brand": "Endorphin.es",
+    "hp": 6,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 75,
+      "m12": 40
     },
     "status": "owned",
     "tags": [
@@ -474,16 +475,16 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "mixup",
     "name": "Mixup",
-    "brand": "",
-    "hp": 0,
+    "brand": "Intellijel",
+    "hp": 6,
     "power": {
-      "p12": 0,
-      "m12": 0
+      "p12": 15,
+      "m12": 16
     },
     "status": "owned",
     "tags": [
@@ -498,13 +499,13 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren."
   },
   {
     "id": "source-denergie",
     "name": "Source d'Énergie",
     "brand": "Eowave",
-    "hp": 0,
+    "hp": 4,
     "power": {
       "p12": 0,
       "m12": 0
@@ -522,6 +523,6 @@
       "gateOut": 0,
       "stereo": false
     },
-    "notes": "HP, stroom en I/O nog controleren."
+    "notes": "I/O nog controleren. Voeding, levert 1,5 A +12 / 1 A −12 / 0,5 A +5. Mk3 = 4 HP; het origineel is 5 HP."
   }
 ]

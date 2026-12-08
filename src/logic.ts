@@ -18,7 +18,8 @@ export function parseTags(s: string): Tag[] {
   return [...new Set(s.split(",").map((t) => slugify(t)).filter((t) => t && t !== "item"))];
 }
 
-export const specsMissing = (m: Module) => !m.hp || (!m.power.p12 && !m.power.m12);
+/** HP 0 = specs nog niet ingevuld. Stroom 0 kan echt zijn (passief, voeding). */
+export const specsMissing = (m: Module) => !m.hp;
 
 export interface ModuleFilter { q: string; statuses: Set<Status>; tags: Set<Tag>; missingSpecs: boolean }
 

@@ -85,8 +85,8 @@ function viewLibrary() {
             m.firmware && h("div", { class: "muted" }, `fw: ${m.firmware}`)),
           h("td", {}, statusBadge(m.status)),
           h("td", { class: "num" }, m.hp || h("span", { class: "warn" }, "?")),
-          h("td", { class: "num" }, m.power.p12 || h("span", { class: "warn" }, "?")),
-          h("td", { class: "num" }, m.power.m12 || "–"),
+          h("td", { class: "num" }, m.hp ? m.power.p12 : h("span", { class: "warn" }, "?")),
+          h("td", { class: "num" }, m.hp ? m.power.m12 : "–"),
           h("td", {}, m.tags.length ? m.tags.map((t) => tagChip(t, f.tags.has(t), () => toggle(f.tags, t)))
             : h("span", { class: "warn" }, "geen tags")),
         ))),
@@ -358,8 +358,8 @@ function caseEditor(cs: Case) {
           h("td", {}, m.name),
           h("td", {}, statusBadge(m.status)),
           h("td", { class: "num" }, m.hp || h("span", { class: "warn" }, "?")),
-          h("td", { class: "num" }, m.power.p12 || h("span", { class: "warn" }, "?")),
-          h("td", { class: "num" }, m.power.m12 || "–"),
+          h("td", { class: "num" }, m.hp ? m.power.p12 : h("span", { class: "warn" }, "?")),
+          h("td", { class: "num" }, m.hp ? m.power.m12 : "–"),
           h("td", {}, chains.length > 1 ? h("strong", {}, `gedeeld: ${chains.join(", ")}`) : chains[0]))))) :
         h("p", { class: "muted" }, "Kies chains rechts."),
       sum.gaps.length > 0 && [h("h3", {}, "Gaten"),
