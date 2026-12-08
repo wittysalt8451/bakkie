@@ -40,4 +40,9 @@ const plugin: Plugin = {
   configureServer: (s) => void s.middlewares.use(dataApi()),
 };
 
-export default defineConfig({ plugins: [plugin], base: "./" });
+export default defineConfig({
+  plugins: [plugin],
+  base: "./",
+  // de app schrijft zelf naar data/; niet herladen bij elke opslag
+  server: { watch: { ignored: ["**/data/**"] } },
+});

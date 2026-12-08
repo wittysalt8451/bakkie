@@ -1,6 +1,9 @@
 export type Tag = string;
 export type Status = "owned" | "wishlist" | "diy" | "own-design";
 export const STATUSES: Status[] = ["owned", "own-design", "diy", "wishlist"];
+export const STATUS_LABEL: Record<Status, string> = {
+  owned: "In bezit", "own-design": "Eigen ontwerp", diy: "DIY", wishlist: "Wishlist",
+};
 
 export interface Module {
   id: string;
@@ -19,10 +22,13 @@ export interface Module {
   };
   firmware?: string;
   notes?: string;
+  panel?: string; // afwerking frontpaneel, zie ui/panel.ts
 }
 
 export interface ChainStep { role: Tag; moduleId?: string; note?: string }
 export interface Chain { id: string; name: string; steps: ChainStep[]; favorite: boolean }
+
+export interface Placement { moduleId: string; row: number; x: number }
 
 export interface Case {
   id: string;
@@ -31,7 +37,7 @@ export interface Case {
   rows: number;
   power: { p12: number; m12: number };
   chainIds: string[];
-  layout?: { moduleId: string; row: number; x: number }[];
+  layout?: Placement[];
 }
 
 export interface TagGroup { group: string; tags: Tag[] }

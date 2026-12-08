@@ -1,15 +1,18 @@
 [
   {
-    "id": "gitaarcase",
-    "name": "Gitaarcase",
+    "id": "voorbeeldcase",
+    "name": "Voorbeeldcase",
     "hp": 84,
-    "rows": 1,
-    "power": {
-      "p12": 0,
-      "m12": 0
-    },
-    "chainIds": [
-      "gitaar-loop-beat"
+    "rows": 2,
+    "power": { "p12": 1500, "m12": 1000 },
+    "chainIds": ["voorbeeld-beat"],
+    "layout": [
+      { "moduleId": "stolperbeats", "row": 0, "x": 0 },
+      { "moduleId": "pams-pro", "row": 0, "x": 29 },
+      { "moduleId": "kickforce2000", "row": 0, "x": 37 },
+      { "moduleId": "erica-snare", "row": 0, "x": 47 },
+      { "moduleId": "source-denergie", "row": 0, "x": 80 },
+      { "moduleId": "mixup", "row": 1, "x": 0 }
     ]
   }
 ]

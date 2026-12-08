@@ -42,13 +42,13 @@ export function save(data: Data, key: Collection) {
     const body = JSON.stringify(data[key]);
     if (mode === "local") {
       localStorage.setItem(LS + key, body);
-      onSaveState(`opgeslagen (browser)`);
+      onSaveState("opgeslagen in browser");
       return;
     }
     try {
       const r = await fetch(`./api/data/${key}`, { method: "PUT", body });
       if (!r.ok) throw new Error(await r.text());
-      onSaveState(`opgeslagen → data/${key}.json`);
+      onSaveState(`opgeslagen · data/${key}.json`);
     } catch (e) {
       onSaveState(`opslaan mislukt: ${e}`);
     }

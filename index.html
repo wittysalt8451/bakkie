@@ -3,20 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f1013" />
   <title>Modular Planner</title>
-  <link rel="stylesheet" href="./src/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='1' y='1' width='14' height='14' rx='2' fill='%23b8bbc0'/><rect x='3' y='3' width='3' height='10' fill='%231a1b1f'/><rect x='7' y='3' width='5' height='10' fill='%23f2a33a'/></svg>" />
 </head>
 <body>
-  <header>
-    <h1>Modular Planner</h1>
-    <nav id="tabs"></nav>
-    <div class="io">
-      <span id="savestate"></span>
-      <button id="export">Export</button>
-      <label class="btn">Import<input id="import" type="file" accept="application/json" hidden /></label>
-    </div>
-  </header>
-  <main id="app"></main>
+  <div id="app"></div>
   <script type="module" src="./src/main.ts"></script>
 </body>
 </html>
